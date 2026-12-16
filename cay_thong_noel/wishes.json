@@ -1,0 +1,137 @@
+{
+  "relationships": {
+    "ban_than": "Bạn thân",
+    "nguoi_than": "Người thân",
+    "nguoi_than_bo": "Bố",
+    "nguoi_than_me": "Mẹ",
+    "nguoi_than_ho_hang": "Họ hàng",
+    "ban_be": "Bạn bè",
+    "nguoi_quen": "Người quen"
+  },
+  "wishes": {
+    "nam": {
+      "ban_than": [
+        "Cuối năm rồi, bớt ôm việc rồi thức khuya cày game lại một chút kẻo sáng ra mặt như gấu trúc nhé ông bạn. Tao ít khi nói mấy câu màu mè, nhưng lúc nào cần chống lưng thì cứ nhắn, tao vẫn ở đây.",
+        "Năm nay mày chạy KPI với ăn hành cũng đủ mệt rồi, mấy ngày lễ cứ tự thưởng cho mình bữa ngon rồi ngủ cho đã. Chúc mày sang năm mới ví dày hơn năm cũ, bớt đau đầu vì mấy chuyện vặt vãnh.",
+        "Giữa anh em mình chắc không cần vòng vo khách sáo làm gì cho nổi da gà. Mong mày giữ được cái đầu lạnh khi làm việc, giữ được sức khỏe, và lúc nào chán đời thì cứ hú tao đi làm ly cà phê ngồi im.",
+        "Cảm ơn mày vì năm qua vẫn chịu đựng nổi cái tính ít nói với hay nói thẳng của tao. Noel này không cần tụ tập ồn ào, chỉ mong mày thấy bình yên và tự hào về những gì mày đã cố gắng.",
+        "Đừng có lấy lý do mùa đông lạnh để lười vận động nữa nhé ông bạn. Chúc mày Noel này đủ ấm, không bị deadline dí lúc nửa đêm và mấy dự định ấp ủ lâu nay sớm thành hình.",
+        "Tao không giỏi mấy lời chúc hoa mỹ đâu, nói thật một câu là có mày làm bạn thân đỡ áp lực đi nhiều. Chúc mày đón lễ thật thoải mái, vui vẻ theo đúng kiểu mày thích.",
+        "Trời cuối năm lạnh rồi, có đi nhậu hay lượn phố cũng nhớ mặc ấm vào kẻo sáng mai lại sụt sịt rồi đổ tại thời tiết. Chúc mày sang năm mới mọi kế hoạch đều xuôi, tiền vào đều tay.",
+        "Chúc ông bạn năm tới đỡ phải gặp mấy ca oái oăm cả trong công việc lẫn chuyện tình cảm. Tối Noel rảnh thì ới một tiếng, anh em làm nồi lẩu nóng cho ấm bụng.",
+        "Nghĩ lại cả năm qua hai thằng vẫn kề vai lúc khó khăn là đủ thấy quý rồi. Mong mày luôn giữ được lửa nhiệt huyết và đừng bao giờ đánh mất sự tử tế của mình.",
+        "Không cần phải gồng mình lúc nào cũng tỏ ra ổn đâu nhé. Cuối năm rồi, cho phép bản thân thở phào một cái và tận hưởng mùa Giáng Sinh thật bình yên bên gia đình."
+      ],
+      "nguoi_than_bo": [
+        "Con ít khi nói mấy lời tình cảm thành tiếng, nhưng lúc nào cũng mong Bố luôn khỏe mạnh và bình an. Cuối năm trời trở lạnh, Bố nhớ mặc thêm áo ấm và đừng làm việc quá sức Bố nhé.",
+        "Cảm ơn Bố vì suốt năm qua luôn âm thầm lo lắng và làm chỗ dựa vững chắc cho cả nhà mình. Con chúc Bố một mùa Giáng Sinh thật nhẹ nhàng, ăn ngon ngủ kỹ và luôn giữ được nụ cười hiền.",
+        "Tính con vốn hơi ít nói nên nhiều lúc ngại hỏi thăm, nhưng lúc nào con cũng để ý xem Bố có mệt không. Con chúc Bố luôn dẻo dai, bớt đi những lo toan thường ngày và luôn vui vẻ bên gia đình.",
+        "Dịp lễ cuối năm rồi, con mong Bố tạm gác hết mọi việc bận rộn lại để nghỉ ngơi cho thoải mái. Có việc gì nặng nhọc hay cần phụ một tay, Bố cứ gọi thẳng cho con nhé.",
+        "Trời đông sương xuống lạnh lắm, Bố đi lại ngoài đường nhớ giữ ấm cổ và cẩn thận Bố nhé. Con chúc Bố đón mùa Noel thật ấm áp và sang năm mới vạn sự hanh thông.",
+        "Không khí Giáng Sinh về rồi, con chỉ mong Bố luôn mạnh khỏe để còn đồng hành cùng cả nhà thật lâu. Con luôn biết ơn những điều giản dị mà Bố đã hy sinh cho mọi người.",
+        "Chúc Bố có những buổi tối cuối năm thật yên bình bên mâm cơm ấm cúng của gia đình. Con mong mọi điều tốt lành và may mắn nhất sẽ luôn đến với Bố.",
+        "Con không giỏi viết những lời hoa mỹ, chỉ muốn nói ngắn gọn là con rất trân trọng và tự hào về Bố. Chúc Bố một mùa lễ hội an lành, tinh thần lúc nào cũng thư thái.",
+        "Mùa đông năm nay gió lạnh hơn chút, Bố nhớ uống nước ấm và giữ gìn sức khỏe đều đặn nhé. Con chúc Bố lúc nào cũng bình an, vui khỏe và hài lòng với cuộc sống.",
+        "Cảm ơn Bố vì đã luôn bao dung với tính cách thẳng thắn và đôi lúc ít chia sẻ của con. Con kính chúc Bố một Giáng Sinh thật trọn vẹn và ấm áp."
+      ],
+      "nguoi_than_ho_hang": [
+        "Cháu ít khi bày tỏ tình cảm thành lời, nhưng luôn mong gia đình mình lúc nào cũng khỏe mạnh và bình an. Cuối năm bận rộn mấy mọi người cũng nhớ ăn uống đúng bữa và nghỉ ngơi đầy đủ nhé.",
+        "Noel năm nay trời trở lạnh rồi, anh chị đi làm về muộn nhớ mặc thêm áo ấm kẻo cảm. Em chúc cả nhà mình có những ngày cuối năm thật nhẹ nhàng, sum vầy và nhiều tiếng cười.",
+        "Cảm ơn cô chú và mọi người suốt năm qua luôn quan tâm, hỏi thăm dù cháu tính hơi trầm ít nói. Cháu chúc gia đình mình đón một mùa Giáng Sinh thật ấm áp và an lành.",
+        "Mùa lễ cuối năm đến rồi, mong mọi người tạm gác lại những bận rộn thường ngày để quây quần bên bữa cơm ngon. Em luôn chúc đại gia đình mình dồi dào sức khỏe và thuận hòa.",
+        "Dù lịch trình cuối năm có dày đặc đến đâu, mọi người cũng nhớ dành cho bản thân vài buổi tối thật yên tĩnh để nạp lại năng lượng. Cháu chúc gia đình mình sang năm mới vạn sự hanh thông.",
+        "Chúc cô chú, anh chị một mùa Noel ấm áp, không cần tiệc tùng cầu kỳ, chỉ cần trong nhà lúc nào cũng rộn ràng niềm vui. Có việc gì cần phụ một tay, mọi người cứ gọi cho cháu nhé.",
+        "Đi lại ngoài đường tối muộn cuối năm mọi người nhớ chạy xe cẩn thận kẻo gió lạnh. Em chúc anh chị sang năm mới công việc thuận buồm xuôi gió và mọi dự tính đều suôn sẻ.",
+        "Không khí Giáng Sinh về rồi, mong ngôi nhà của gia đình mình lúc nào cũng đầy sự ấm áp và bình yên. Cháu chúc mọi người luôn vững tâm và giữ được nụ cười rạng rỡ.",
+        "Cảm ơn mọi người vì những lần âm thầm giúp đỡ mà chẳng cần nhắc đến công lao. Em chúc gia đình mình đón năm mới thật nhiều may mắn, tài lộc và sức khỏe.",
+        "Cháu không khéo ăn nói cho lắm, chỉ xin gửi lời chúc chân thành nhất đến cả nhà dịp cuối năm. Chúc gia đình mình luôn gắn kết, khỏe mạnh và có một mùa đông thật ấm."
+      ],
+      "ban_be": [
+        "Lâu rồi không ngồi nói chuyện nhiều, nhưng tôi vẫn luôn nhớ và quý cách bạn sống rất đàng hoàng. Chúc bạn mấy ngày lễ cuối năm thật thư giãn, công việc thuận lợi và mọi thứ đều suôn sẻ.",
+        "Tôi không giỏi khuấy động không khí hay nhắn tin hỏi thăm thường xuyên, nên gửi lời chúc gọn ở đây vậy. Mong bạn mùa đông này luôn khỏe mạnh, ăn ngon ngủ kỹ và gặp nhiều may mắn.",
+        "Năm nay chắc bạn cũng trải qua không ít chuyện vui buồn lẫn lộn. Chúc bạn khép lại năm cũ thật gọn gàng, giữ lại niềm vui và bước qua mùa lễ thật thoải mái.",
+        "Trời lạnh rồi, ra đường nhớ giữ ấm và đừng để bản thân kiệt sức vì công việc nhé. Chúc bạn có một kỳ nghỉ lễ đúng nghĩa bên những người bạn thật sự quý mến.",
+        "Cảm ơn bạn vì thỉnh thoảng vẫn rủ tôi đi chơi dù biết tôi hay ngại chỗ đông người. Chúc bạn cuối năm túi tiền rủng rỉnh, tinh thần thoải mái và luôn giữ được năng lượng tích cực.",
+        "Nói ngắn gọn thôi cho đúng chất của tôi: chúc bạn mùa Noel này không bị deadline dí, có thời gian nghỉ ngơi thật đã và sớm hoàn thành mấy kế hoạch riêng.",
+        "Cuối năm có bận rộn tổng kết đến mấy cũng đừng bỏ bữa tối nhé bạn. Chúc bạn một Giáng Sinh an lành, sáng dậy thấy lòng nhẹ tênh và đầy năng lượng.",
+        "Chúc bạn sang năm mới sự nghiệp lên hương, sức khỏe dẻo dai và gặp được những người đồng hành thật ăn ý. Hôm nào rảnh mình hẹn nhau làm ly cà phê tất niên nhé.",
+        "Giữa nhịp sống vội vã cuối năm, mong bạn vẫn giữ được khoảng lặng dễ chịu cho riêng mình. Chúc bạn và gia đình đón mùa lễ thật ấm cúng, vui vẻ.",
+        "Dù ít khi nhắn tin tán gẫu nhưng tôi luôn mong mọi điều tốt lành đến với bạn. Chúc bạn có một cái kết năm cũ thật đẹp và khởi đầu năm mới thật rực rỡ."
+      ],
+      "nguoi_quen": [
+        "Dù chúng ta chưa có nhiều dịp trò chuyện sâu, tôi vẫn muốn gửi đến bạn một lời chúc chân thành nhân dịp cuối năm. Chúc bạn mùa Noel ấm áp, công việc ổn định và mọi việc đều thuận lợi.",
+        "Tôi hơi ít nói với người mới quen, nên có gì thiếu sót mong bạn thông cảm nhé. Chúc bạn có những ngày cuối năm thật bình yên, sức khỏe tốt và nhiều niềm vui giản dị.",
+        "Thời tiết cuối năm khá lạnh, chúc bạn đi lại an toàn và luôn giữ được tinh thần thoải mái. Hy vọng năm tới sẽ có dịp ngồi nói chuyện với bạn nhiều hơn.",
+        "Chúc bạn một mùa lễ hội nhẹ nhàng, không quá ồn ào nhưng đủ ấm áp để khép lại một năm cố gắng. Mong mọi dự định sắp tới của bạn đều đi đúng hướng.",
+        "Gửi bạn lời chúc ngắn gọn nhưng thật tâm: chúc bạn luôn khỏe, luôn vui và tìm thấy sự bình yên trong từng ngày bình thường nhất.",
+        "Cảm ơn bạn đã ghé qua xem chiếc cây thông nhỏ này. Chúc bạn đón một mùa Giáng Sinh thật an lành bên gia đình và những người thân thiết.",
+        "Cuối năm rồi, chúc bạn gặt hái được những thành quả xứng đáng cho sự nỗ lực suốt thời gian qua. Mong mùa lễ này mang đến cho bạn thật nhiều tiếng cười và sự thư thái.",
+        "Trời trở đông se lạnh, chúc bạn luôn giữ ấm cơ thể và có những phút giây nghỉ ngơi thật trọn vẹn. Chúc bạn năm mới nhiều sức khỏe và thuận lợi.",
+        "Gửi bạn một chút ánh sáng ấm áp từ cây thông đêm Noel. Hy vọng mọi điều tốt đẹp và may mắn nhất sẽ đồng hành cùng bạn trong chặng đường sắp tới.",
+        "Chúc bạn có một kỳ nghỉ lễ thật dễ chịu bên bạn bè và người thân. Mong những ngày cuối năm của bạn luôn ngập tràn bình yên và niềm vui giản dị."
+      ]
+    },
+    "nu": {
+      "ban_than": [
+        "Này bạn thân, cuối năm rồi bớt suy nghĩ lung tung với bớt thức khuya lại giùm tôi cái nhé. Tôi lười nói lời ngọt ngào lắm, nhưng chuyện gì khó cứ nhắn, tôi vẫn luôn đứng về phía bạn.",
+        "Cảm ơn bạn năm qua đã chịu nghe tôi cằn nhằn đủ thứ chuyện trên đời mà không chán. Chúc bạn Noel này ăn thật ngon, ngủ thật sâu và gặp toàn người tử tế với mình.",
+        "Bạn giỏi giang và mạnh mẽ quen rồi, nhưng thỉnh thoảng mệt quá thì cứ nghỉ chứ đừng cố gồng. Chúc bạn mùa đông này đủ ấm áp, công việc suôn sẻ và lúc nào cũng giữ được nụ cười thoải mái nhất.",
+        "Giữa hai đứa mình chắc chẳng cần chúc kiểu sến súa làm gì đâu nhỉ. Chỉ mong bạn luôn khỏe mạnh, tiền vào đều đều và không phải bận tâm vì mấy chuyện không xứng đáng.",
+        "Trời lạnh rồi đấy, ra đường nhớ quàng khăn giữ cổ họng chứ đừng chỉ lo mặc đẹp không thôi. Chúc bạn có những ngày cuối năm thật thư giãn, thích gì mua nấy mà không phải đắn đo.",
+        "Tôi biết mình hơi ít nói với hay thẳng tính quá đà, nhưng thật sự rất quý bạn. Chúc bạn đón mùa lễ thật bình yên, trọn vẹn và sang năm mới bứt phá rực rỡ hơn nữa.",
+        "Noel này bạn muốn đi ăn đồ nướng hay uống trà sữa cứ nhắn, tôi đi cùng ngay không cần suy nghĩ. Chúc bạn luôn xinh đẹp, tự tin và chẳng bao giờ phải buồn vì chuyện vớ vẩn.",
+        "Cảm ơn bạn vì lúc nào cũng hiểu mấy câu nói cộc lốc của tôi mà không giận. Mong mùa đông này mang đến cho bạn thật nhiều niềm vui và những bất ngờ dễ thương.",
+        "Chúc bạn năm tới công việc thăng tiến vù vù, sức khỏe dồi dào để còn đi du lịch cùng nhau nữa chứ. Cứ sống thật vui và yêu bản thân thật nhiều nhé.",
+        "Đừng tự tạo áp lực cho mình quá nhiều vào dịp cuối năm nhé. Bạn đã cố gắng rất giỏi suốt cả năm nay rồi, giờ là lúc nghỉ ngơi và nhận quà thôi."
+      ],
+      "nguoi_than_me": [
+        "Con ít khi nói lời ngọt ngào thành tiếng, nhưng lúc nào cũng thương và mong Mẹ luôn khỏe mạnh nhất. Cuối năm trời lạnh rồi, Mẹ nhớ mặc thêm áo ấm và đừng thức khuya lo cho cả nhà quá nhiều Mẹ nhé.",
+        "Cảm ơn Mẹ vì suốt năm qua luôn chăm lo từng bữa ăn giấc ngủ cho cả gia đình mình. Con chúc Mẹ một mùa Giáng Sinh thật ấm áp, lòng luôn nhẹ nhàng và tràn ngập tiếng cười.",
+        "Tính con hơi khép kín nên ít khi chia sẻ, nhưng lúc nào con cũng ghi nhớ từng sự quan tâm thầm lặng của Mẹ. Con mong Mẹ luôn vui khỏe, ngủ thật ngon mỗi tối và ít bận tâm lo nghĩ.",
+        "Dịp lễ này con chỉ mong Mẹ tạm gác hết việc nhà lại để nghỉ ngơi và tận hưởng vài ngày thật thảnh thơi. Có việc gì cần phụ giúp, Mẹ cứ gọi thẳng cho con ngay nhé.",
+        "Mùa đông về rồi, Mẹ nhớ uống nước ấm và giữ ấm tay chân cẩn thận kẻo lạnh Mẹ nhé. Con chúc Mẹ luôn tươi tắn, bình an và nhận được thật nhiều niềm vui giản dị mỗi ngày.",
+        "Không khí Giáng Sinh đến rồi, con chúc Mẹ luôn giữ được sự an yên và mạnh khỏe bên gia đình mình. Đối với con, thấy Mẹ khỏe mạnh và vui vẻ đã là món quà lớn nhất rồi.",
+        "Con không giỏi viết những lời chúc hoa mỹ, chỉ muốn chúc Mẹ có một mùa Noel thật êm đềm và ấm cúng. Mong mọi điều tốt lành nhất sẽ luôn ở bên Mẹ.",
+        "Cảm ơn Mẹ đã luôn kiên nhẫn lắng nghe và bao dung với những lúc con ít nói hay bướng bỉnh. Con chúc Mẹ sang năm mới thật nhiều sức khỏe và niềm vui trọn vẹn.",
+        "Trời cuối năm gió lạnh hơn trước nhiều, Mẹ ra ngoài nhớ mang khăn quàng và áo khoác dày nhé. Con kính chúc Mẹ một mùa Giáng Sinh thật hạnh phúc bên con cháu.",
+        "Chúc Mẹ khép lại một năm vất vả thật nhẹ nhàng và đón những ngày lễ thật bình yên. Con luôn mong Mẹ sống thật vui, thật khỏe mỗi ngày."
+      ],
+      "nguoi_than_ho_hang": [
+        "Cháu không giỏi nói những lời hoa mỹ, nhưng lúc nào cũng mong cả nhà mình luôn khỏe mạnh và bình an nhất. Cuối năm bận rộn việc nhà việc công ty mấy mọi người cũng nhớ dành thời gian nghỉ ngơi nhé.",
+        "Mùa đông đến rồi, cô chú và anh chị đi đường nhớ mặc ấm và chú ý giữ gìn sức khỏe kẻo ốm vặt. Cháu chúc gia đình mình có những ngày cuối năm thật nhẹ nhàng và ấm cúng.",
+        "Cảm ơn mọi người vì năm qua luôn âm thầm quan tâm và thông cảm cho cái tính hơi khép kín của em. Em chúc cả nhà đón một mùa lễ thật ấm áp, vui vẻ và sum vầy.",
+        "Tính cháu hay giữ trong lòng ít khi nói ra, nhưng cháu luôn biết ơn tình cảm của gia đình mình. Chúc mọi người luôn rạng rỡ, công việc hanh thông và mọi chuyện đều xuôi chèo mát mái.",
+        "Dịp lễ này chúc anh chị tạm gác hết mọi bộn bề lại để tận hưởng vài ngày thật thảnh thơi. Nếu có việc gì cần người phụ giúp, mọi người cứ gọi thẳng cho em nhé.",
+        "Cháu chúc cả nhà một mùa Noel an lành, tối về luôn có giấc ngủ ngon và tinh thần thoải mái. Mong mọi điều tốt đẹp nhất sẽ luôn ở bên gia đình mình.",
+        "Giáng Sinh về rồi, chúc cô chú và các anh chị luôn giữ được vẻ tươi tắn và tâm hồn bình yên trước mọi bộn bề. Chúc đại gia đình mình luôn gắn kết và yêu thương nhau.",
+        "Trời lạnh thế này mọi người nhớ uống nước ấm và giữ gìn sức khỏe cẩn thận nhé. Em chúc gia đình mình sang năm mới công việc suôn sẻ, tài lộc dồi dào và vạn sự bình an.",
+        "Cháu ít khi nói lời ngọt ngào nhưng luôn mong cả nhà có thật nhiều khoảnh khắc hạnh phúc giản dị mỗi ngày. Chúc mọi người một mùa lễ hội ấm cúng bên người thân.",
+        "Cảm ơn mọi người đã luôn chu đáo hỏi thăm và nâng đỡ cháu suốt thời gian qua. Cháu chúc gia đình mình đón năm mới thật nhiều niềm vui và bình an."
+      ],
+      "ban_be": [
+        "Tôi vốn ít khi chủ động nhắn tin hỏi thăm, nhưng vẫn luôn quý sự chân thành và dễ mến của bạn. Chúc bạn mùa Noel thật ấm áp, mọi kế hoạch cuối năm đều hoàn thành gọn gàng.",
+        "Cuối năm chắc công việc và cuộc sống cũng nhiều thứ phải lo, nhớ giữ gìn sức khỏe và ăn uống đầy đủ nhé. Chúc bạn có một kỳ nghỉ lễ thật vui và thoải mái bên mọi người.",
+        "Tôi không giỏi nói chuyện khéo léo, nên chúc thẳng một câu thật lòng: mong bạn luôn bình an, công việc thuận lợi và gặp thật nhiều may mắn trong thời gian tới.",
+        "Cảm ơn bạn vì mỗi lần gặp nhau luôn mang lại cảm giác thoải mái, không bị gượng gạo. Chúc bạn mùa đông này luôn đủ ấm, tinh thần nhẹ nhàng và nhiều niềm vui nhỏ mỗi ngày.",
+        "Trời trở gió rồi, nhớ chăm sóc bản thân kỹ một chút nhé. Chúc bạn khép lại năm cũ thật êm đẹp và có một mùa lễ hội đúng như những gì bạn mong đợi.",
+        "Gửi tới bạn lời chúc đơn giản nhưng thật tâm: luôn khỏe mạnh, luôn tự tin và chẳng bao giờ phải buồn phiền vì những chuyện không đáng.",
+        "Mùa Noel năm nay chúc bạn lúc nào cũng rạng rỡ, đi làm không gặp sếp khó tính, đi chơi không gặp trời mưa. Mong mọi dự định năm mới của bạn đều nở hoa.",
+        "Cuối năm bận rộn thế nào cũng nhớ dành thời gian đi dạo phố ngắm đèn Giáng Sinh và tự thưởng cho mình một món nhỏ nhé bạn. Chúc bạn luôn an yên và vui vẻ.",
+        "Tuy chúng ta không phải ngày nào cũng trò chuyện, nhưng tôi vẫn luôn dõi theo và mừng cho những bước tiến của bạn. Chúc bạn một mùa đông thật ấm áp và nhiều tiếng cười.",
+        "Chúc bạn có những ngày lễ thật nhẹ nhàng bên gia đình và những người bạn trân quý. Mong sang năm mới mọi cánh cửa may mắn đều mở ra với bạn."
+      ],
+      "nguoi_quen": [
+        "Dù chúng ta chưa nói chuyện với nhau nhiều, tôi vẫn rất vui khi bạn ghé qua trang nhỏ này. Chúc bạn có một mùa Noel thật ấm áp, an lành và nhiều niềm vui giản dị.",
+        "Tính tôi hơi ngại bắt chuyện trước, nên xin gửi lời chúc gọn nhẹ mà chân thành nhất ở đây. Mong bạn luôn khỏe mạnh, công việc suôn sẻ và gặp nhiều điều may mắn.",
+        "Cuối năm trời se lạnh, chúc bạn đi lại cẩn thận và luôn giữ được tinh thần thư thái. Hy vọng thời gian tới sẽ có dịp trò chuyện cùng bạn nhiều hơn.",
+        "Chúc bạn những ngày cuối năm thật nhẹ nhàng, tạm gác lại hết mệt mỏi để tận hưởng không khí lễ hội ấm cúng. Mong mọi dự định của bạn sớm thành hiện thực.",
+        "Gửi bạn một chút không khí bình yên từ chiếc cây thông này. Chúc bạn luôn vui vẻ, rạng rỡ và được bao quanh bởi những người thật sự tốt với mình.",
+        "Cảm ơn bạn đã dành chút thời gian mở chiếc thiệp nhỏ này. Chúc bạn một mùa đông không lạnh và một cái kết năm cũ thật trọn vẹn.",
+        "Mùa Giáng Sinh an lành đang ghé qua từng góc phố, chúc bạn có những khoảnh khắc thật thư giãn bên người thân yêu. Mong năm mới mang đến cho bạn nhiều sức khỏe và thành công.",
+        "Cuối năm bận rộn mấy cũng nhớ chăm sóc bản thân thật tốt nhé. Chúc bạn luôn giữ được tinh thần lạc quan, gặp nhiều người tử tế và mọi chuyện đều suôn sẻ.",
+        "Gửi bạn chút hơi ấm từ ánh đèn cây thông đêm đông. Chúc bạn có một kỳ nghỉ lễ thật vui, nhiều kỷ niệm đẹp và bước sang năm mới thật rực rỡ.",
+        "Tuy chưa có dịp nói chuyện nhiều nhưng tôi vẫn luôn chúc bạn có thật nhiều niềm vui nhỏ mỗi ngày. Chúc bạn đón một mùa Noel thật bình yên và hạnh phúc."
+      ]
+    }
+  }
+}
