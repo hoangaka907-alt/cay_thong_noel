@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Cây Thông Noel của HMQ</title>
+  <meta name="description" content="Không gian Giáng Sinh đêm đông của HMQ — bầu trời sao 3D, cây thông lộng lẫy và hộp quà lời chúc dành riêng cho bạn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Warm Blurred Christmas Night Background Behind Transparent 3D Canvas -->
+  <div class="scene-backdrop" aria-hidden="true">
+    <img class="scene-backdrop__image" src="./bg-noel.png" alt="" loading="lazy" decoding="async" fetchpriority="low" />
+    <div class="scene-backdrop__scrim"></div>
+  </div>
+
+  <!-- Full-bleed 3D Starry Sky & Christmas Tree Canvas Host -->
+  <div id="scene-container" class="scene-container" aria-hidden="true"></div>
+  <div class="frost-vignette" aria-hidden="true"></div>
+
+  <!-- Top Frosted Marquee Ticker -->
+  <div class="wish-ticker" id="wish-ticker" role="region" aria-label="Hoạt động mở quà gần đây">
+    <div class="wish-ticker__viewport">
+      <div class="wish-ticker__track" id="wish-ticker-track"></div>
+    </div>
+  </div>
+
+  <!-- Fixed Top Navigation Bar -->
+  <header class="top-bar" id="top-bar">
+    <div class="top-bar__inner">
+      <a href="#hero" class="brand-mark" id="brand-home-link" aria-label="Cây Thông Noel của HMQ">
+        <span class="brand-mark__star" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 2L14.4 9.2L22 12L14.4 14.8L12 22L9.6 14.8L2 12L9.6 9.2L12 2Z" />
+          </svg>
+        </span>
+        <span class="brand-mark__text">HMQ <span class="brand-mark__dot">·</span> NOEL</span>
+      </a>
+
+      <div class="top-bar__actions">
+        <div class="identity-pill" id="identity-pill" hidden>
+          <span class="identity-pill__dot" aria-hidden="true"></span>
+          <span id="identity-pill-text">Chưa mở khóa</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Frameless Hero Banner over 3D Starry Night Sky -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__backdrop" aria-hidden="true">
+        <span class="hero__aurora hero__aurora--teal"></span>
+        <span class="hero__aurora hero__aurora--gold"></span>
+        <span class="hero__aurora hero__aurora--crimson"></span>
+
+        <span class="hero__bokeh hero__bokeh--1"></span>
+        <span class="hero__bokeh hero__bokeh--2"></span>
+        <span class="hero__bokeh hero__bokeh--3"></span>
+        <span class="hero__bokeh hero__bokeh--4"></span>
+        <span class="hero__bokeh hero__bokeh--5"></span>
+        <span class="hero__bokeh hero__bokeh--6"></span>
+        <span class="hero__bokeh hero__bokeh--7"></span>
+        <span class="hero__bokeh hero__bokeh--8"></span>
+        <span class="hero__bokeh hero__bokeh--9"></span>
+        <span class="hero__bokeh hero__bokeh--10"></span>
+
+        <div class="hero__santa-track">
+          <svg class="hero__santa-svg" viewBox="0 0 380 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <!-- Trailing sparkle dust -->
+            <path d="M12 64l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5z" opacity="0.65" />
+            <circle cx="28" cy="54" r="2.1" opacity="0.7" />
+            <circle cx="39" cy="69" r="1.6" opacity="0.55" />
+            <circle cx="51" cy="59" r="1.4" opacity="0.6" />
+            <!-- Sleigh runners & body -->
+            <path d="M56 79c18 5 52 5 73-2 7-2.5 11-7 13-13l-4-2c-2 5-5 8-10 10-18 6-48 6-65 2-4-1-6-3-5-6 1-2.5 4-3 6-1.5l2-3c-5-2.5-10-.5-11.5 4-1.5 4.5.8 9.5 6.5 11.5z" />
+            <path d="M68 72c12 3 34 3 47 0 6-1.5 10-6 11-12 1-5-2-9-6-10-4-1-7 2-9 5-4 6-13 8-22 6-6-1-11-5-14-10-2-3-5-4-8-2-3 2-3 7-2 11 2 6 6 10 13 12z" />
+            <!-- Gift sack & Santa silhouette -->
+            <path d="M74 52c-5-6-3-14 3-17 5-2 11 1 13 7 1 4 0 8-2 11l-14-1z" />
+            <path d="M90 56c1-8 5-15 11-17 2-.8 4.5 0 6 1.5l7 7c1.5 1.5 1.5 4-.5 5-2 1-4.5 0-6-1.5l-3-2.5-1 7.5H90z" />
+            <circle cx="99" cy="34" r="5" />
+            <path d="M94 31c1.5-5 6-7 11-5 3 1 5 3.5 6 6.5l-17-1.5z" />
+            <circle cx="112" cy="33" r="2" />
+            <!-- Reins -->
+            <path d="M113 51l56-9m-56 9l114-11m-114 11l174-14" stroke="currentColor" stroke-width="1.15" fill="none" opacity="0.72" />
+            <defs>
+              <g id="reindeer">
+                <path d="M8 31c5-5 13-6 20-3l6-9 4-1-1 8c3 1 5 3 4 5-1 2-4 2.5-7 1.5l-4 3c1 5-1 10-5 13l-2.5-1.5c3-2.5 4-6 3-10l-9 1-6 9-2.5-1.5 5-9c-3-1-4-3.5-1-5.5z" />
+                <path d="M35 18l-2-7m2 7l4-6m-3 3l-4-2m4 2l3-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" />
+              </g>
+            </defs>
+            <!-- Reindeer 1..3 (lead has Rudolph nose sparkle) -->
+            <use href="#reindeer" x="154" y="18" />
+            <use href="#reindeer" x="216" y="14" />
+            <g transform="translate(278, 10)">
+              <use href="#reindeer" />
+              <circle cx="42.5" cy="29" r="2.2" fill="#ff5b6e" />
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__eyebrow-pill">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>Winter Night · 2026</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          Cây Thông Noel <span class="hero__title-accent">của HMQ</span>
+        </h1>
+
+        <div class="hero__cta-row">
+          <button type="button" class="btn-primary" id="scroll-to-tree">
+            <span>Khám phá cây thông</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 5v14M5 12l7 7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="scroll-cue" id="scroll-cue" aria-label="Cuộn xuống ngắm cây thông 3D">
+        <span class="scroll-cue__track" aria-hidden="true">
+          <span class="scroll-cue__thumb"></span>
+        </span>
+      </button>
+    </section>
+
+    <!-- Frameless Full-Bleed 3D Tree Stage -->
+    <section class="tree-stage" id="tree-stage" aria-labelledby="stage-title">
+      <header class="stage-floating-header">
+        <h2 class="stage-title" id="stage-title">Đêm Giáng Sinh</h2>
+        <p class="stage-subtitle" id="stage-greeting">
+          Xoay cây thông 360° và chọn một hộp quà treo trên tán để mở lời chúc của HMQ.
+        </p>
+      </header>
+
+      <div class="tree-hud">
+        <span>Kéo xoay 360°</span>
+        <span class="tree-hud__sep" aria-hidden="true">·</span>
+        <span>Cuộn / chụm zoom</span>
+        <span class="tree-hud__sep" aria-hidden="true">·</span>
+        <span>Chạm hộp quà mở thiệp</span>
+        <span class="tree-hud__sep" aria-hidden="true">·</span>
+        <button type="button" class="tree-hud__back" id="back-to-sky-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Bầu trời sao</span>
+        </button>
+      </div>
+
+      <div class="tree-fallback glass-panel frost-border" id="tree-fallback" hidden>
+        <p>Trình duyệt hoặc thiết bị hiện chưa hỗ trợ WebGL để hiển thị không gian 3D.</p>
+        <button type="button" class="btn-wine" id="fallback-wish-btn">Mở một lời chúc ngẫu nhiên</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Opening Name Modal (required on entry to unlock music & 3D scene) -->
+  <div
+    class="modal-backdrop"
+    id="name-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="name-modal-title"
+    aria-describedby="name-modal-desc"
+    aria-hidden="true"
+  >
+    <div class="modal-card name-modal-card glass-panel frost-border">
+      <div class="modal-card__header">
+        <span class="modal-kicker">Chào mừng ghé thăm</span>
+        <h2 class="modal-title" id="name-modal-title">Cây Thông Noel của HMQ</h2>
+        <p class="modal-subtitle" id="name-modal-desc">
+          Nhập tên của bạn để bật nhạc Giáng Sinh và bước vào không gian đêm đông.
+        </p>
+      </div>
+
+      <form class="identity-form" id="name-form" novalidate>
+        <div class="field-group">
+          <label class="field-label field-label--block" for="guest-name">Tên của bạn</label>
+          <input
+            type="text"
+            id="guest-name"
+            class="text-input"
+            maxlength="40"
+            autocomplete="off"
+            placeholder="Nhập tên hoặc biệt danh của bạn..."
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn-primary btn-full" id="enter-site-btn" disabled>
+          <span>Vào ngắm cây thông</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Gift Identity Modal (opens on first gift click for an unlocked name) -->
+  <div
+    class="modal-backdrop"
+    id="intro-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="intro-title"
+    aria-describedby="intro-desc"
+    aria-hidden="true"
+  >
+    <div class="modal-card glass-panel frost-border">
+      <div class="modal-card__header">
+        <div class="modal-card__top">
+          <span class="modal-kicker">Xác thực khách ghé thăm</span>
+          <button type="button" class="wish-close-btn" id="intro-modal-close" aria-label="Đóng bảng chọn danh tính">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+        <h2 class="modal-title" id="intro-title">Bạn là ai với HMQ?</h2>
+        <p class="modal-subtitle" id="intro-desc">
+          Chọn đúng giới tính và mối quan hệ thật với HMQ để mở hộp quà đầu tiên của bạn.
+        </p>
+      </div>
+
+      <form class="identity-form" id="identity-form" novalidate>
+        <!-- Gender Selection -->
+        <fieldset class="field-group">
+          <legend class="field-label">1. Giới tính của bạn</legend>
+          <div class="gender-grid">
+            <button type="button" class="choice-card" data-gender="nam" aria-pressed="false">
+              <svg class="choice-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <circle cx="10" cy="14" r="5" />
+                <path d="M14 10l6-6M15 4h5v5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Nam</span>
+            </button>
+
+            <button type="button" class="choice-card" data-gender="nu" aria-pressed="false">
+              <svg class="choice-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <circle cx="12" cy="9" r="5" />
+                <path d="M12 14v7M9 18h6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Nữ</span>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- Relationship Selection -->
+        <fieldset class="field-group">
+          <legend class="field-label">2. Mối quan hệ với chủ cây</legend>
+          <div class="relation-grid">
+            <button type="button" class="choice-chip" data-relationship="ban_than" aria-pressed="false">Bạn thân</button>
+            <button type="button" class="choice-chip" data-relationship="nguoi_than" aria-pressed="false">Người thân</button>
+            <button type="button" class="choice-chip" data-relationship="ban_be" aria-pressed="false">Bạn bè</button>
+            <button type="button" class="choice-chip" data-relationship="nguoi_quen" aria-pressed="false">Người quen</button>
+          </div>
+          <div class="family-sub-group" id="family-sub-group" hidden>
+            <span class="family-sub-label">Chọn chi tiết người thân:</span>
+            <div class="family-grid">
+              <button type="button" class="choice-chip choice-chip--sub" data-family-role="bo" aria-pressed="false">Bố</button>
+              <button type="button" class="choice-chip choice-chip--sub" data-family-role="me" aria-pressed="false">Mẹ</button>
+              <button type="button" class="choice-chip choice-chip--sub" data-family-role="ho_hang" aria-pressed="false">Họ hàng</button>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Half-joking Warning -->
+        <div class="warning-note" role="note">
+          <svg class="warning-note__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 3L2.5 20h19L12 3z" stroke-linejoin="round" />
+            <path d="M12 10v4M12 17.5v.5" stroke-linecap="round" />
+          </svg>
+          <p>
+            <strong>Cảnh báo nhẹ:</strong> Bắt buộc phải chọn đúng mối quan hệ thật nhé! Cố tình chọn bừa là hệ thống tự nhận diện, hoặc lỡ nhận phải lời chúc “lệch pha” ngượng chín người thì ráng chịu đấy.
+          </p>
+        </div>
+
+        <p class="form-status" id="form-status" aria-live="polite">
+          Vui lòng chọn đủ Giới tính và Mối quan hệ để mở quà.
+        </p>
+
+        <button type="submit" class="btn-primary btn-full" id="unlock-btn" disabled>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="4" y="11" width="16" height="10" rx="2.5" />
+            <path d="M8 11V7.5a4 4 0 018 0" stroke-linecap="round" />
+          </svg>
+          <span>Xác nhận &amp; mở quà</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Frosted-Glass Wish Card Modal -->
+  <div
+    class="modal-backdrop"
+    id="wish-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="wish-modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-card wish-modal-card glass-panel frost-border" id="wish-modal-card" data-card-theme="default">
+      <div class="wish-modal__top">
+        <span class="wish-badge" id="wish-badge">Lời chúc dành cho bạn</span>
+        <div class="wish-modal__meta">
+          <span class="wish-counter" id="wish-counter">01 / 10</span>
+          <button type="button" class="wish-close-btn" id="wish-modal-close" aria-label="Đóng thiệp chúc mừng">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <h2 class="wish-modal__title" id="wish-modal-title">Một món quà nhỏ từ cây thông</h2>
+
+      <blockquote class="wish-modal__body" id="wish-text">
+        Đang mở lời chúc...
+      </blockquote>
+
+      <p class="wish-modal__signature" id="wish-signature"></p>
+
+      <div class="wish-modal__footer">
+        <button type="button" class="btn-primary btn-full" id="wish-modal-done">
+          <span>Đóng thiệp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Bottom-Right Audio Control -->
+  <button
+    type="button"
+    class="audio-toggle glass-panel frost-border"
+    id="audio-toggle"
+    aria-pressed="false"
+    aria-label="Bật hoặc tắt âm thanh Giáng Sinh"
+    title="Bật / tắt âm thanh"
+  >
+    <svg class="audio-icon audio-icon--on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M11 5L6 9H3v6h3l5 4V5z" stroke-linejoin="round" />
+      <path d="M15.5 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke-linecap="round" />
+    </svg>
+    <svg class="audio-icon audio-icon--off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M11 5L6 9H3v6h3l5 4V5z" stroke-linejoin="round" />
+      <path d="M21 9l-6 6M15 9l6 6" stroke-linecap="round" />
+    </svg>
+  </button>
+
+  <script src="./audio.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
